@@ -57,7 +57,7 @@ Now you are ready for opening Aton. For that, you can open your browser and go t
  - __password:__ `adminaton`
 
 ## Aton Windows install guide
-__This section has not been done__ as it is not tested yed.
+__This section has not been done__ as it is not tested yet.
 
 # Prepare managed computers
 The computers that will be managed with Aton just need to have installed `SSH`. Installation varies between operating systems and distribution. For Windows, it is necessary to have `Chocolatey`.
